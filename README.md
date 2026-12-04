@@ -13,4 +13,4 @@ Hosted on [Cloudflare Pages](https://pages.cloudflare.com) and uses Cloudflare f
 
 ## Licence
 
-Available under [Creative Commons Attribution Share Alike 4.0 International](LICENSE.md).
+Available under [Creative Commons Attribution Share Alike 4.0 International](LICENSE).
