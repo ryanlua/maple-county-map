@@ -11,6 +11,6 @@ Hosted on [Cloudflare Pages](https://pages.cloudflare.com) and uses Cloudflare f
 ![Maple County flat map](public/images/maps/default.png)
 ![Maple County satellite map](public/images/maps/satellite.png)
 
-## Licence
+## License
 
 Available under [Creative Commons Attribution Share Alike 4.0 International](LICENSE).
