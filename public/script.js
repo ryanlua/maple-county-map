@@ -209,7 +209,7 @@ const otherLayer = L.geoJSON(other, {
 
 const atmLayer = L.geoJSON(atms, {
     pointToLayer(geoJsonPoint, latlng) {
-        const quantity = geoJsonPoint.properties && geoJsonPoint.properties.quantity;
+        const quantity = geoJsonPoint.properties?.quantity;
         const title = quantity ? quantity + 'x ATM' : 'ATM';
         return L.marker(latlng, {
             icon: new PointIcon({ iconUrl: 'images/markers/atm-point.png' }),
@@ -285,9 +285,9 @@ searchControl.on('search:locationfound', function (e) {
         e.layer.addTo(map);
     }
 
-    if (e.layer.getPopup && e.layer.getPopup()) {
+    if (e.layer.getPopup?.()) {
         e.layer.openPopup();
-    } else if (e.layer.getTooltip && e.layer.getTooltip()) {
+    } else if (e.layer.getTooltip?.()) {
         e.layer.openTooltip();
     }
 });
