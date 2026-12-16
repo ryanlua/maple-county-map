@@ -1,4 +1,4 @@
-var chargingPoints = {
+const chargingPoints = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -92,7 +92,7 @@ var chargingPoints = {
     ],
 };
 
-var gasStations = {
+const gasStations = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -142,7 +142,7 @@ var gasStations = {
     ],
 };
 
-var gunStores = {
+const gunStores = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -170,7 +170,7 @@ var gunStores = {
     ],
 };
 
-var jobs = {
+const jobs = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -231,7 +231,7 @@ var jobs = {
     ],
 };
 
-var teams = {
+const teams = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -321,7 +321,7 @@ var teams = {
     ],
 };
 
-var hospitals = {
+const hospitals = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -349,7 +349,7 @@ var hospitals = {
     ],
 };
 
-var banks = {
+const banks = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -377,7 +377,7 @@ var banks = {
     ],
 };
 
-var dealerships = {
+const dealerships = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -429,7 +429,7 @@ var dealerships = {
     ],
 };
 
-var mechanics = {
+const mechanics = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -457,7 +457,7 @@ var mechanics = {
     ],
 };
 
-var houses = {
+const houses = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -1156,7 +1156,7 @@ var houses = {
     ],
 };
 
-var atms = {
+const atms = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -1258,7 +1258,7 @@ var atms = {
     ],
 };
 
-var vans = {
+const vans = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -1429,7 +1429,7 @@ var vans = {
     ],
 };
 
-var tunnels = {
+const tunnels = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -1490,7 +1490,7 @@ var tunnels = {
     ],
 };
 
-var other = {
+const other = {
     "type": "FeatureCollection",
     "features": [
         {
@@ -1555,7 +1555,7 @@ var other = {
     ],
 };
 
-var buildings = {
+const buildings = {
     "type": "FeatureCollection",
     "features": [
         {
